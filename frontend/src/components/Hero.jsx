@@ -21,7 +21,7 @@ const Hero = () => {
           {/* Greeting */}
           <div className="mb-6 animate-fade-in">
             <Badge variant="outline" className="text-emerald-400 border-emerald-400/50 px-4 py-1">
-              👋 Welcome to my portfolio
+              Welcome to my portfolio
             </Badge>
           </div>
 
