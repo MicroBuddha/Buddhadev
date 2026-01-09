@@ -119,26 +119,26 @@ export const portfolioData = {
   biologicalProjects: [
     {
       id: 1,
-      title: "Project Title - Add Your Project",
-      description: "Add description of your M.Sc biological project here. Include the objectives, methodologies used, and key findings from your wet lab work.",
-      technologies: ["Microbiology", "Proteomics", "Lab Techniques"],
-      duration: "M.Sc Project",
+      title: "Post Translational Modifications of Malarial Parasite",
+      description: "Using 'omics' to study clinical features of Haematological Infectious Diseases. Identifying and analyzing stage-specific Post-Translational Modifications (PTMs) in the malarial parasite and identifying relevant ones for further analysis using bioinformatics platforms.",
+      technologies: ["Proteomics", "Bioinformatics", "MaxQuant", "Perseus", "MS Excel", "PTM Analysis"],
+      duration: "M.Tech Project (Ongoing)",
       type: "biological"
     },
     {
       id: 2,
-      title: "Project Title - Add Your Project",
-      description: "Add description of your M.Tech biological project here. Describe the experimental procedures, data analysis methods, and significant outcomes.",
-      technologies: ["Bioinformatics", "Molecular Biology", "Data Analysis"],
-      duration: "M.Tech Project",
+      title: "Structural Variability of β-globin Subunits in Thalassaemia",
+      description: "Bioinformatics analysis of common mutations in the Beta-globin gene responsible for Thalassaemia. Predicted loss of function and structural changes caused by these mutations using various bioinformatics platforms and software.",
+      technologies: ["Bioinformatics", "Structural Analysis", "Gene Mutation Analysis", "Protein Modeling"],
+      duration: "M.Sc Project (Jan 2015 - Jul 2015)",
       type: "biological"
     },
     {
       id: 3,
-      title: "Project Title - Add Your Project",
-      description: "Add another biological research project if applicable. Detail the research question, experimental design, and contributions to the field.",
-      technologies: ["Cell Culture", "Biochemistry", "Statistical Analysis"],
-      duration: "Research Project",
+      title: "Measuring Deformability of Single Red Blood Cells",
+      description: "Reviewed research publications and studied different non-microfluidic techniques to measure red blood cell deformability. Focused on understanding various measurement methodologies and their applications in clinical settings.",
+      technologies: ["Cell Biology", "Non-microfluidic Techniques", "Literature Review", "RBC Analysis"],
+      duration: "Seminar Project (Oct 2020 - Dec 2020)",
       type: "biological"
     }
   ],
