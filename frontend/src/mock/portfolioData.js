@@ -84,7 +84,8 @@ export const portfolioData = {
       description: "Developed transformer-based segmentation models (MedSAM, SegFormer-B5) for detecting Oral Potentially Malignant Lesions from clinical images, improving boundary localization and lesion identification.",
       technologies: ["PyTorch", "Transformers", "Medical Imaging", "Segmentation"],
       codeLink: "#",
-      status: "Published - ICPR 2024"
+      status: "Published - ICPR 2024",
+      type: "computational"
     },
     {
       id: 2,
@@ -92,7 +93,8 @@ export const portfolioData = {
       description: "Classifier-enhanced deep learning framework for differentiating erythroblast stages from blood smear images with limited data, combining CNN-based feature extraction with traditional ML classifiers.",
       technologies: ["CNN", "Scikit-learn", "PyTorch", "Medical Imaging"],
       codeLink: "#",
-      status: "Published - ICPR 2024"
+      status: "Published - ICPR 2024",
+      type: "computational"
     },
     {
       id: 3,
@@ -100,7 +102,8 @@ export const portfolioData = {
       description: "Implements a Mixture of Experts framework for improved classification performance on OPMD datasets, leveraging ensemble learning techniques.",
       technologies: ["Deep Learning", "Ensemble Methods", "PyTorch"],
       codeLink: "#",
-      status: "Published - ISBI 2025"
+      status: "Published - ISBI 2025",
+      type: "computational"
     },
     {
       id: 4,
@@ -108,7 +111,35 @@ export const portfolioData = {
       description: "Extraction of handcrafted features including Haralick texture, Hu moments, and hyperspectral features for OPMD classification and analysis.",
       technologies: ["Feature Engineering", "OpenCV", "Image Processing"],
       codeLink: "#",
-      status: "Research"
+      status: "Research",
+      type: "computational"
+    }
+  ],
+
+  biologicalProjects: [
+    {
+      id: 1,
+      title: "Project Title - Add Your Project",
+      description: "Add description of your M.Sc biological project here. Include the objectives, methodologies used, and key findings from your wet lab work.",
+      technologies: ["Microbiology", "Proteomics", "Lab Techniques"],
+      duration: "M.Sc Project",
+      type: "biological"
+    },
+    {
+      id: 2,
+      title: "Project Title - Add Your Project",
+      description: "Add description of your M.Tech biological project here. Describe the experimental procedures, data analysis methods, and significant outcomes.",
+      technologies: ["Bioinformatics", "Molecular Biology", "Data Analysis"],
+      duration: "M.Tech Project",
+      type: "biological"
+    },
+    {
+      id: 3,
+      title: "Project Title - Add Your Project",
+      description: "Add another biological research project if applicable. Detail the research question, experimental design, and contributions to the field.",
+      technologies: ["Cell Culture", "Biochemistry", "Statistical Analysis"],
+      duration: "Research Project",
+      type: "biological"
     }
   ],
 
