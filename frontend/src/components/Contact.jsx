@@ -34,16 +34,16 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-20 bg-slate-950">
+    <section id="contact" className="py-20 bg-white">
       <div className="container mx-auto px-6">
         <div className="max-w-6xl mx-auto">
           {/* Section Header */}
           <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
               Get in Touch
             </h2>
-            <div className="w-24 h-1 bg-emerald-500 mx-auto mb-6"></div>
-            <p className="text-slate-400 text-lg max-w-2xl mx-auto">
+            <div className="w-24 h-1 bg-emerald-600 mx-auto mb-6"></div>
+            <p className="text-gray-600 text-lg max-w-2xl mx-auto">
               Interested in collaboration or have questions? Feel free to reach out!
             </p>
           </div>
@@ -51,18 +51,18 @@ const Contact = () => {
           <div className="grid md:grid-cols-2 gap-8">
             {/* Contact Information */}
             <div className="space-y-6">
-              <h3 className="text-2xl font-semibold text-white mb-6">Contact Information</h3>
+              <h3 className="text-2xl font-semibold text-gray-900 mb-6">Contact Information</h3>
               
-              <Card className="bg-slate-900 border-slate-800 p-6">
+              <Card className="bg-gray-50 border-gray-200 p-6 hover:shadow-lg transition-shadow">
                 <div className="flex items-start space-x-4">
-                  <div className="p-2 bg-emerald-500/10 rounded-lg">
-                    <Mail className="text-emerald-400" size={24} />
+                  <div className="p-2 bg-emerald-100 rounded-lg">
+                    <Mail className="text-emerald-600" size={24} />
                   </div>
                   <div>
-                    <h4 className="text-white font-semibold mb-1">Email</h4>
+                    <h4 className="text-gray-900 font-semibold mb-1">Email</h4>
                     <a
                       href={`mailto:${personalInfo.email}`}
-                      className="text-slate-400 hover:text-emerald-400 transition-colors"
+                      className="text-gray-600 hover:text-emerald-600 transition-colors"
                     >
                       {personalInfo.email}
                     </a>
@@ -70,16 +70,16 @@ const Contact = () => {
                 </div>
               </Card>
 
-              <Card className="bg-slate-900 border-slate-800 p-6">
+              <Card className="bg-gray-50 border-gray-200 p-6 hover:shadow-lg transition-shadow">
                 <div className="flex items-start space-x-4">
-                  <div className="p-2 bg-emerald-500/10 rounded-lg">
-                    <Phone className="text-emerald-400" size={24} />
+                  <div className="p-2 bg-emerald-100 rounded-lg">
+                    <Phone className="text-emerald-600" size={24} />
                   </div>
                   <div>
-                    <h4 className="text-white font-semibold mb-1">Phone</h4>
+                    <h4 className="text-gray-900 font-semibold mb-1">Phone</h4>
                     <a
                       href={`tel:${personalInfo.phone}`}
-                      className="text-slate-400 hover:text-emerald-400 transition-colors"
+                      className="text-gray-600 hover:text-emerald-600 transition-colors"
                     >
                       {personalInfo.phone}
                     </a>
@@ -87,14 +87,14 @@ const Contact = () => {
                 </div>
               </Card>
 
-              <Card className="bg-slate-900 border-slate-800 p-6">
+              <Card className="bg-gray-50 border-gray-200 p-6 hover:shadow-lg transition-shadow">
                 <div className="flex items-start space-x-4">
-                  <div className="p-2 bg-emerald-500/10 rounded-lg">
-                    <MapPin className="text-emerald-400" size={24} />
+                  <div className="p-2 bg-emerald-100 rounded-lg">
+                    <MapPin className="text-emerald-600" size={24} />
                   </div>
                   <div>
-                    <h4 className="text-white font-semibold mb-1">Location</h4>
-                    <p className="text-slate-400">{personalInfo.address}</p>
+                    <h4 className="text-gray-900 font-semibold mb-1">Location</h4>
+                    <p className="text-gray-600">{personalInfo.address}</p>
                   </div>
                 </div>
               </Card>
@@ -102,11 +102,11 @@ const Contact = () => {
 
             {/* Contact Form */}
             <div>
-              <h3 className="text-2xl font-semibold text-white mb-6">Send a Message</h3>
-              <Card className="bg-slate-900 border-slate-800 p-6">
+              <h3 className="text-2xl font-semibold text-gray-900 mb-6">Send a Message</h3>
+              <Card className="bg-gray-50 border-gray-200 p-6">
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <div>
-                    <label htmlFor="name" className="text-slate-300 text-sm font-medium mb-2 block">
+                    <label htmlFor="name" className="text-gray-700 text-sm font-medium mb-2 block">
                       Name
                     </label>
                     <Input
@@ -116,13 +116,13 @@ const Contact = () => {
                       required
                       value={formData.name}
                       onChange={handleChange}
-                      className="bg-slate-950 border-slate-700 text-white focus:border-emerald-500"
+                      className="bg-white border-gray-300 text-gray-900 focus:border-emerald-500 focus:ring-emerald-500"
                       placeholder="Your name"
                     />
                   </div>
 
                   <div>
-                    <label htmlFor="email" className="text-slate-300 text-sm font-medium mb-2 block">
+                    <label htmlFor="email" className="text-gray-700 text-sm font-medium mb-2 block">
                       Email
                     </label>
                     <Input
@@ -132,13 +132,13 @@ const Contact = () => {
                       required
                       value={formData.email}
                       onChange={handleChange}
-                      className="bg-slate-950 border-slate-700 text-white focus:border-emerald-500"
+                      className="bg-white border-gray-300 text-gray-900 focus:border-emerald-500 focus:ring-emerald-500"
                       placeholder="your.email@example.com"
                     />
                   </div>
 
                   <div>
-                    <label htmlFor="subject" className="text-slate-300 text-sm font-medium mb-2 block">
+                    <label htmlFor="subject" className="text-gray-700 text-sm font-medium mb-2 block">
                       Subject
                     </label>
                     <Input
@@ -148,13 +148,13 @@ const Contact = () => {
                       required
                       value={formData.subject}
                       onChange={handleChange}
-                      className="bg-slate-950 border-slate-700 text-white focus:border-emerald-500"
+                      className="bg-white border-gray-300 text-gray-900 focus:border-emerald-500 focus:ring-emerald-500"
                       placeholder="What is this about?"
                     />
                   </div>
 
                   <div>
-                    <label htmlFor="message" className="text-slate-300 text-sm font-medium mb-2 block">
+                    <label htmlFor="message" className="text-gray-700 text-sm font-medium mb-2 block">
                       Message
                     </label>
                     <Textarea
@@ -163,14 +163,14 @@ const Contact = () => {
                       required
                       value={formData.message}
                       onChange={handleChange}
-                      className="bg-slate-950 border-slate-700 text-white focus:border-emerald-500 min-h-[120px]"
+                      className="bg-white border-gray-300 text-gray-900 focus:border-emerald-500 focus:ring-emerald-500 min-h-[120px]"
                       placeholder="Your message..."
                     />
                   </div>
 
                   <Button
                     type="submit"
-                    className="w-full bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-semibold"
+                    className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold shadow-md hover:shadow-lg transition-all"
                   >
                     <Send size={18} className="mr-2" />
                     Send Message
