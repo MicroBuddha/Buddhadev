@@ -106,9 +106,9 @@ const Projects = () => {
                 <div>
                   <h4 className="text-blue-900 font-semibold mb-2">Biological Research Projects</h4>
                   <p className="text-blue-700 text-sm">
-                    These projects represent wet lab research conducted during M.Sc and M.Tech programs, 
-                    involving hands-on experimental work in microbiology, proteomics, and bioinformatics. 
-                    Please update the project titles and descriptions with your actual research work.
+                    These projects represent biological research conducted during M.Sc and M.Tech programs, 
+                    involving bioinformatics analysis, proteomics, and computational approaches to study 
+                    haematological diseases, gene mutations, and cellular biology.
                   </p>
                 </div>
               </div>
